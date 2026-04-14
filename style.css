@@ -1,0 +1,10 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0a0a; /* 深色背景，與畫布一致 */
+  overflow: hidden; /* 隱藏滾動條，避免破壞全螢幕感 */
+}
+
+canvas {
+  display: block;
+}
